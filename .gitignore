@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+pad.png
+pad_m.png
+transformer/out/*.png
